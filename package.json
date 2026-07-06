@@ -1,0 +1,29 @@
+{
+  "name": "creatorflow",
+  "version": "0.1.0",
+  "private": true,
+  "description": "One-Stop Smart Content Creation Platform",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "login": "npm run build --silent && node dist/cli.js login",
+    "platforms": "npm run build --silent && node dist/cli.js platforms",
+    "wechat-channels": "npm run build --silent && node dist/cli.js wechat-channels",
+    "ffmpeg": "node scripts/ffmpeg.cjs",
+    "check": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "dotenv": "^16.4.5",
+    "playwright": "^1.45.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.10",
+    "ffmpeg-static": "^5.3.0",
+    "tsx": "^4.16.2",
+    "typescript": "^5.5.3"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
